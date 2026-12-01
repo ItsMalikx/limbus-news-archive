@@ -30,7 +30,7 @@ tokens, font and scale but keeps its own page design (see that repo's DESIGN.md)
 | "All" type | `#b2a1e7` | The All row's selection color |
 
 Category colors share one OKLCH lightness (0.75) and chroma (~0.13), defined in
-`limbus-news-pipeline/site_templates/js/config.js`:
+`assets/js/config.js`:
 
 | Category | Color | | Category | Color |
 |---|---|---|---|---|
