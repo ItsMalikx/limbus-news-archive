@@ -17,7 +17,7 @@
 //   view.zoomIn() / zoomOut() / fitToView() / resetView() / setZoom(scale, anchor?, animate?)
 //   view.panTo(x, y) / getViewportState() / moved() (the last press dragged: ignore its click)
 //
-// The same file is copied to the composer (composer_site/app/zoomview.js); edit it here.
+// The same file is copied to the composer (composer/app/zoomview.js); edit it here.
 
 const NO_PAN = "button, a, input, select, textarea, label, [data-no-pan]";
 
