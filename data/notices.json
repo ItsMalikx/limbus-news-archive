@@ -1,5 +1,37 @@
 [
   {
+    "id": 708,
+    "source_id": 708,
+    "title": "Schemacraft Beta Survey Notice",
+    "content": "Hello, Manager.\n\nThank you for playing Schemacraft Beta.\n\nWe are gathering feedback to help us improve Schemacraft, and we would appreciate hearing what you thought. Please share your honest impressions in the survey below.\n\nIf you do not remember something or have not experienced it, please choose answers equivalent to \"not applicable,\" such as \"Never tried.\"\n\n▶ Survey period: Dec. 3rd, 2026 (Thu), 19:00 ~ December 9th, 2026 (Wed), 23:59 (KST)\n▶ Survey link: https://forms.gle/SA4LoQeaCz8RxHHL7\n▶ Estimated time: About 20 minutes\n▶ Open to: Managers who have played Schemacraft Beta\n\n※ You will need to enter your in-game UID to complete this survey. It will be used only to analyze your responses alongside your Schemacraft play records.\n※ Please submit only one response per account.\n※ Responses may be excluded from the results if the UID cannot be verified, if they are duplicates, or if they are unrelated to the survey.\n\nWe will strive to improve our in-game content based on the cherished feedback of our Managers.\n\nThank you.",
+    "date": "2026-12-03",
+    "type": "Announcements",
+    "tags": [],
+    "date_source": "steam-posted",
+    "order": 959,
+    "match_method": "linked",
+    "lastmod": "2026-12-03",
+    "slug": "2026-12-03-schemacraft-beta-survey-notice",
+    "number": 708,
+    "summary": "We are gathering feedback to help us improve Schemacraft, and we would appreciate hearing what you thought."
+  },
+  {
+    "id": 707,
+    "source_id": 707,
+    "title": "Notice: Dec. 3rd Known Issues and Hotfix ETA",
+    "content": "Hello, this is Project Moon.\n\nWe would like to inform you of the known issues identified after the Scheduled Update on Dec. 3rd, 2026, along with the hotfix schedule and detailed information.\n\nPlease refer below for more information.\n\n[ To-be Hotfixed ]\n▶ Fixed an issue where, in Schemacraft, the \"Clear Schema 5 Boss Encounter\" Achievement conditions is not fulfilled when clearing the Schema 6 Boss Encounter\n→ Relevant Achievements: Loadout (24), Cohesion (4), Crafting (12), Obstacles (1), a total of 41 Achievements\n\n※ Once the Hotfix has been deployed, meeting the Achievement conditions as written will be cleared even in runs where Schema 6 Boss Encounter has been cleared.\n※ Managers who have finished their runs before Hotfix deployment will have their Achievements cleared retroactively. We will inform you again once we have a more concrete schedule for retroactive achievement clears.\n\n[ Hotfix ETA ]\n- Dec. 3rd (Thu), 18:00 (KST)\n- There may be a delay of approximately 10 minutes.\n\n※ The Hotfix will be deployed upon restarting the game, and does not require a separate client update. However, please note that additional in-game downloads may occur.\n\n[ Issues to be resolved with the next Scheduled Update ]\n▶ (AOS) An issue where, under certain circumstances, unintended afterimages may linger\n\nWe sincerely apologize for the inconvenience.",
+    "date": "2026-12-03",
+    "type": "Fixes",
+    "tags": [],
+    "date_source": "steam-posted",
+    "order": 958,
+    "match_method": "linked",
+    "lastmod": "2026-12-03",
+    "slug": "2026-12-03-notice-dec-3rd-known-issues-and-hotfix-eta",
+    "number": 707,
+    "summary": "Lists 2 known issues, including ones involving Encounter.\nIncludes the hotfix schedule."
+  },
+  {
     "id": 706,
     "source_id": 705,
     "title": "2026, Dec. 3rd Scheduled Update Notice",
@@ -11,7 +43,7 @@
       "Balance",
       "Rewards"
     ],
-    "date_source": "steam-event-start",
+    "date_source": "steam-posted",
     "order": 957,
     "match_method": "linked",
     "lastmod": "2026-12-01",
