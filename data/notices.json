@@ -1,5 +1,23 @@
 [
   {
+    "id": 713,
+    "source_id": 713,
+    "title": "Notice: Dec. 10th, 2026 Known Issues and Hotfix ETA",
+    "content": "Hello, this is Project Moon.\n\nWe would like to inform you of the known issues identified after the Scheduled Update on Dec. 10th, 2026, along with the hotfix schedule and detailed information.\n\nPlease refer below for more information.\n\n[ Hotfixed ]\n▶ Addressed an issue where it may become impossible to progress the battle in certain Ch. 8.5-1 Stages\n- Conditions: Reaching the pattern-changing HP threshold due to Bleed damage\n- Cause: The logic to trigger a Stagger at a certain HP threshold was missing\n- Temporary Fix: \"Does not take Bleed damage\" effect will be added to the \"Thrashing to Hatch\" Keyword\n※ The fix for the underlying issue requires an internal logic change; therefore, the actual fix for this issue will be updated via the next Scheduled Update (the temporary fix will be reverted once the actual fix has been deployed).\n\n▶ Fixed an issue where Heishou Pack - Si Branch Adept Meursault's \"Garroting Serpentcoil [絶巳絞殺]\" and \"Headserpent's Mortal Flurry [伯巳絶命巳亂]\" were missing their unique Clash Win animations\n\n▶ (EN Only) Fixed an incorrect translation in one of the Schemacraft Achievement conditions\n\n▶ Fixed typos and missing voicelines in Ch. 8.5-1\n\n[ Hotfix ETA ]\n- Dec. 10th (Thu) 18:30 (KST)\n- There may be a delay of approximately 10 minutes.\n\n※ The Hotfix will be deployed upon restarting the game, and does not require a separate client update. However, please note that additional in-game downloads may occur.\n\n[ Issues to be resolved with a Scheduled Update ]\n\n▶ (AOS) An issue where rapidly tapping the [Begin Class] may rarely cause a server error\n\n▶ (EN Only) An issue where, in the results screen of Stage 8.5-4, Korean text may become visible\n\n▶ An issue where, when conditions are met, it may become impossible to progress the battle in certain Ch. 8.5-1 Stages (the underlying issue will be fixed)\n\n▶ An issue where certain UI elements in Ch. 8.5 Spring Cultivation are missing\n\n▶ (AOS, iOS) An issue where the Spring Cultivation title screen does not load\n\n▶ (STEAM) An issue where the Spine animation is missing from the Threadspin Tier 5 upgrade cutscene\n\nWe sincerely apologize for the inconvenience.",
+    "date": "2026-12-10",
+    "type": "Fixes",
+    "tags": [
+      "Main Story"
+    ],
+    "date_source": "steam-posted",
+    "order": 966,
+    "match_method": "linked",
+    "lastmod": "2026-12-10",
+    "slug": "2026-12-10-notice-dec-10th-2026-known-issues-and-hotfix-eta",
+    "number": 713,
+    "summary": "Lists 9 known issues, including ones involving Threadspin Tier, Clash Win and the Spring Cultivation.\nIncludes the hotfix schedule and 1 other change."
+  },
+  {
     "id": 712,
     "source_id": 712,
     "title": "2026, Dec. 10th Scheduled Update Notice",
